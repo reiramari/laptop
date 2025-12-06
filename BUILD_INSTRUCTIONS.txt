@@ -1,0 +1,42 @@
+# System Info Collector - Build Instructions
+
+## 📦 What You Have
+
+This is the source code to build SystemInfoCollector.exe
+
+## 🚀 Build Steps on New Laptop
+
+### Step 1: Install Python
+- Download Python from https://www.python.org/downloads/
+- **Important:** Check "Add Python to PATH" during installation
+
+### Step 2: Install Dependencies
+Open PowerShell in this folder and run:
+```powershell
+py -m pip install -r requirements.txt
+```
+
+### Step 3: Build the EXE
+Run:
+```powershell
+py -m PyInstaller --onefile --console --name="SystemInfoCollector" system_info_collector.py
+```
+
+OR just double-click `build_exe.bat`
+
+### Step 4: Get Your EXE
+Your EXE will be in the `dist` folder!
+
+## ✅ The EXE includes:
+- Device Type detection
+- Model, RAM, CPU, Storage (SSD/HDD)
+- IP Address, MAC Address, Serial Number
+- Auto-upload to Google Spreadsheet
+- **Embedded credentials** - no separate files needed!
+
+## 📊 Data goes to:
+https://docs.google.com/spreadsheets/d/17C8Lo8LI8MUui1R7Gs22bsnXOPmiEv8-YHdjZAt4SSQ/edit
+
+---
+
+Built with Python + PyInstaller
